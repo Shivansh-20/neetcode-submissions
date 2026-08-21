@@ -1,6 +1,6 @@
 # NeetCode Solutions — @Shivansh-20
 
-> Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions` of shiv
+> Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions` 
 
 ---
 
